@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "JSALT 2025 'Play Your Part': How One Summer Team Turned Into Toolkits, Datasets and a Challenge"
-description: "SDialog, Synth-DoPaCo / BeTraC 2026, a COLM 2026 interpretability study and EmoPilot — the outcomes of the team I led at the Jelinek Summer Workshop, all now published"
+description: "SDialog, Synth-DoPaCo, a COLM 2026 interpretability study and EmoPilot — the outcomes of the team I led at the Jelinek Summer Workshop, all now published"
 permalink: /jsalt-2025-play-your-part/
 ---
 
@@ -16,10 +16,6 @@ A year and a half later, everything that came out of that summer is now in the o
 **Data**
 
 - 🩺 **Synth-DoPaCo** — *Generating Synthetic Doctor-Patient Conversations for Long-form Audio Summarization* (Labrak, Grünert, Baroudi, Chun, Cyrta, Burdisso, Hassoon, Liu, Rothschild, Van Deusen, Motlicek, Perrault, **Marxer**, Schaaf), **Interspeech 2026**. 8,800 synthetic first-visit consultations (~1,300 h of audio) with transcripts and SOAP notes: persona-driven LLM dialogues rendered by multi-speaker TTS with overlaps, room acoustics and sound events, plus LLM-written reference notes — built entirely from open-weight models, released [CC-BY-4.0 on Hugging Face](https://huggingface.co/datasets/Play-Your-Part/Synth-DoPaCo). [Paper DOI](https://doi.org/10.21437/Interspeech.2026-2901)
-
-**Challenge**
-
-- 🏁 **BeTraC 2026** — Synth-DoPaCo became the training data for the [Beyond Transcription Challenge](https://betrac.github.io/): generate clinical SOAP notes *directly from audio*, with no intermediate transcription allowed, in lightweight (≤6B) and heavyweight (≤36B) tracks. Results — including evaluation on real recorded OSCE consultations — were reported in the [challenge overview paper](https://arxiv.org/abs/2611.39970) (Chun, Cornell, Hassoon, Garcia-Perera, Müller, Schaaf, Perrault, Nov 2026).
 
 **Models & methods**
 
