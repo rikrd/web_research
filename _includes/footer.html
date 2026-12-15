@@ -1,39 +1,44 @@
 <footer class="site-footer h-card">
-  <data class="u-url" href="{{ "/" | relative_url }}"></data>
+  <div class="wrapper footer-grid">
 
-  <div class="wrapper">
+    <div class="footer-col footer-col-1">
+      <h2 class="footer-heading">{{ site.title | escape }}</h2>
+      <p>Professeur des Universités — Université de Toulon · LIS UMR CNRS 7020</p>
+      {%- if site.email -%}
+      <p><a class="u-email" href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+      {%- endif -%}
+    </div>
 
-    <h2 class="footer-heading">{{ site.title | escape }}</h2>
+    <div class="footer-col">
+      <h3>Site</h3>
+      <ul>
+        <li><a href="{{ '/research/' | relative_url }}">Research</a></li>
+        <li><a href="{{ '/publications/' | relative_url }}">Publications</a></li>
+        <li><a href="{{ '/projects/' | relative_url }}">Projects</a></li>
+        <li><a href="{{ '/teaching/' | relative_url }}">Teaching</a></li>
+        <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
+      </ul>
+    </div>
 
-    <div class="footer-col-wrapper">
-      <div class="footer-col footer-col-1">
-        <ul class="contact-list">
-          <li class="p-name">
-            {%- if site.author -%}
-              {{ site.author | escape }}
-            {%- else -%}
-              {{ site.title | escape }}
-            {%- endif -%}
-            </li>
-            {%- if site.email -%}
-            <li><a class="u-email" href="mailto:{{ site.email }}">{{ site.email }}</a></li>
-            {%- endif -%}
-        </ul>
-      </div>
-
-      <div class="footer-col footer-col-2">
-        {%- include social.html -%}
-      </div>
-
-      <div class="footer-col footer-col-3">
-        <p>{{- site.description | escape -}}</p>
-        
-        <!-- Add Privacy Policy Link -->
-        <p><a href="{{ "/privacy-policy/" | relative_url }}" class="privacy-policy-link">Privacy Policy</a></p>
-      </div>
-      
+    <div class="footer-col">
+      <h3>Elsewhere</h3>
+      <ul>
+        <li><a href="https://scholar.google.com/citations?user=EloO3uwAAAAJ">Google Scholar</a></li>
+        <li><a href="https://orcid.org/0000-0001-5099-5059">ORCID</a></li>
+        <li><a href="https://github.com/{{ site.github_username }}">GitHub</a></li>
+        <li><a href="https://sigmoid.social/@ricardmp">Mastodon</a></li>
+        <li><a href="https://cv.hal.science/ricard-marxer">HAL</a></li>
+        <li><a href="{{ '/assets/Ricard-Marxer-CV.pdf' | relative_url }}">CV (PDF)</a></li>
+      </ul>
     </div>
 
   </div>
 
+  <div class="footer-bottom">
+    <div class="wrapper">
+      © {{ site.time | date: "%Y" }} {{ site.title }} ·
+      <a href="{{ '/privacy-policy/' | relative_url }}" class="privacy-policy-link">Privacy Policy</a> ·
+      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+    </div>
+  </div>
 </footer>

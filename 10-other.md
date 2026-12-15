@@ -4,8 +4,10 @@ title: Other
 permalink: /other/
 ---
 
+Before my academic career in machine learning I was active in the **generative art** scene (exhibitions, conferences, workshops, art festivals), which is also where the [Geomerative](https://github.com/rikrd/geomerative) and [Fisica](https://github.com/rikrd/fisica) libraries come from.
+
 ### Caligraft
-   [<img style="max-width: 200px; float: right; margin: 1em; overflow: auto;" src="{{ site.baseurl }}/assets/caligraft.jpg">](https://web.archive.org/web/20161207052849/http://www.caligraft.com/)
+[<img class="fig-right" src="{{ site.baseurl }}/assets/caligraft.jpg" alt="Caligraft interactive typography piece">](https://web.archive.org/web/20161207052849/http://www.caligraft.com/)
 
   [Caligraft](https://web.archive.org/web/20161207052849/http://www.caligraft.com/) (2006) is a generative art work which consists of a series of interactive pieces exploring the limits of representation in typographies and texts.
 
@@ -18,26 +20,26 @@ permalink: /other/
 
 ### Mechanical attractors
 
-   <img style="max-width: 200px; float: right; margin: 1em; overflow: auto;" src="{{ site.baseurl }}/assets/mechanical_attractors.png">
+   <img class="fig-right" src="{{ site.baseurl }}/assets/mechanical_attractors.png" alt="Frame from Mechanical attractors">
 
    Mechanical attractors (2010) is a collection of virtual artifacts involving simple physical interactions that are concrete, predictable and easy to understand for everyone. The output of the experiments consists simply in drawing the paths of some of the objects in the scene.
 
 ### Other projects and collaborations
- 
-   [<img style="max-width: 200px; float: right; margin: 1em; overflow: auto;" src="{{ site.baseurl }}/assets/written_images.png">](http://www.writtenimages.net/)
- 
+
+   [<img class="fig-right" src="{{ site.baseurl }}/assets/written_images.png" alt="WrittenImages generative book">](http://www.writtenimages.net/)
+
  I was invited to contribute artwork for the generative book [WrittenImages](http://www.writtenimages.net/). For each print of the book all the processes submitted by the artists are exectued realising unique results for each book.
- 
- 
+
+
   [Earth](https://vimeo.com/10779097), [Apple](https://vimeo.com/10782743) and [Moon](https://vimeo.com/10782479) are three small toy examples of using the library Fisica. These are 2D physics simulations ran twice, given the deterministic nature of them they will result in the same movements, collisions and resting positions of the bodies involved.
 
-   [<img style="max-width: 600px; margin: 1em; overflow: auto;" src="{{ site.baseurl }}/assets/vimeo.png">](https://vimeo.com/10779097)
-   
-   <img style="max-width: 200px; float: right; margin: 1em; overflow: auto;" src="{{ site.baseurl }}/assets/cascadeonwheels.jpg">
- 
+   [<img class="fig-center" style="max-width: 600px;" src="{{ site.baseurl }}/assets/vimeo.png" alt="Fisica demo frames">](https://vimeo.com/10779097)
+
+   <img class="fig-right" src="{{ site.baseurl }}/assets/cascadeonwheels.jpg" alt="Cascade on Wheels traffic visualisation">
+
    Collaborated on *Cascade on Wheels*, a traffic visualization project by *Steph Thirion*.
-   
-   
+
+
 ## Talks, interviews & features
 
  - [Mosaic UOC interview](http://mosaic.uoc.edu/2014/05/27/entrevista-a-ricard-marxer) \\

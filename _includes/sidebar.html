@@ -1,15 +1,34 @@
-<div class="sidebar">
-    <h3>Recent Posts</h3>
-    <ul>
-      {% for post in site.posts limit:5 %}
-        <li>
-          <a href="{{ post.url | relative_url }}">{{ post.title }}</a><br>
-          <small>{{ post.date | date: "%b %-d, %Y" }}</small>
-        </li>
-      {% endfor %}
-    </ul>
-    <p style="margin-top:1em;">
-        <a href="/news/" class="see-all-news">… see all News</a>
-      </p>
-  </div>
-  
+<div class="side-card">
+  <h3>Positions</h3>
+  <ul>
+    <li>Full Professor <span class="fact-role">Université de Toulon · LIS UMR CNRS 7020 (2023–)</span></li>
+    <li>Researcher <span class="fact-role">International Laboratory on Learning Systems (ILLS), CNRS, Montréal (2025–)</span></li>
+    <li>Affiliate member <span class="fact-role">Mila – Quebec AI Institute (2026–)</span></li>
+    <li>Adjunct professor <span class="fact-role">École de technologie supérieure (ÉTS), Montréal (2026–)</span></li>
+  </ul>
+</div>
+
+<div class="side-card">
+  <h3>Latest news</h3>
+  <ul>
+    {% for post in site.posts limit:4 %}
+      <li>
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a><br>
+        <small>{{ post.date | date: "%b %-d, %Y" }}</small>
+      </li>
+    {% endfor %}
+  </ul>
+  <a href="{{ '/news/' | relative_url }}" class="see-all-news">… see all news →</a>
+</div>
+
+<div class="side-card">
+  <h3>Find me</h3>
+  <ul>
+    <li><a href="https://scholar.google.com/citations?user=EloO3uwAAAAJ">Google Scholar</a></li>
+    <li><a href="https://orcid.org/0000-0001-5099-5059">ORCID</a></li>
+    <li><a href="https://github.com/{{ site.github_username }}">GitHub</a></li>
+    <li><a href="https://sigmoid.social/@ricardmp">Mastodon</a></li>
+    <li><a href="https://cv.hal.science/ricard-marxer">HAL</a></li>
+    <li><a href="{{ '/assets/Ricard-Marxer-CV.pdf' | relative_url }}">CV (PDF)</a></li>
+  </ul>
+</div>

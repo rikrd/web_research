@@ -4,21 +4,19 @@ title: Publications
 permalink: /publications/
 ---
 
+<div class="stat-strip">
+  <div class="stat"><b>92</b><span>publications</span></div>
+  <div class="stat"><b>26</b><span>journal articles</span></div>
+  <div class="stat"><b>54</b><span>conference papers</span></div>
+  <div class="stat"><b>7</b><span>preprints</span></div>
+  <div class="stat"><b>3</b><span>patents</span></div>
+</div>
+
+<p style="text-align:center; margin-top:-1.2rem;"><a href="https://scholar.google.com/citations?user=EloO3uwAAAAJ">Google Scholar</a> · <a href="https://orcid.org/0000-0001-5099-5059">ORCID</a> · <a href="https://cv.hal.science/ricard-marxer">HAL</a></p>
+
 <div class="hl-banner">
   <span class="hl-kicker">Fresh from the lab</span>
   <h2 class="hl-title">Selected recent highlights</h2>
-</div>
-
-<div class="hl-card">
-  <a class="hl-fig" href="https://hal.science/hal-05857021">
-    <img src="{{ '/assets/highlights/fig_lf2ar.png' | relative_url }}" alt="LF2AR architecture: backbone layers between composition and refinement layers with attention residuals" loading="lazy">
-  </a>
-  <div class="hl-text">
-    <h3>LF²AR: Accounting for Layerwise Dynamics to Improve Multimodal Adaptation of Language Models</h3>
-    <p class="hl-meta"><span class="badge b-conf">COLM 2026</span> S. Cuervo, A. Moumen, Y. Labrak, S. Khurana, A. Laurent, M. Rouvier, P. Woodland, <strong>R. Marxer</strong></p>
-    <p class="hl-note">Reading speech/image adaptation of text LMs through the layerwise abstraction–refinement dynamics of transformers, and instantiating it in a simple fusion/fission architecture.</p>
-    <p class="hl-links"><a href="https://hal.science/hal-05857021">HAL</a> · <a href="https://arxiv.org/abs/2503.06211">arXiv</a></p>
-  </div>
 </div>
 
 <div class="hl-card">
@@ -30,6 +28,18 @@ permalink: /publications/
     <p class="hl-meta"><span class="badge b-pre">Preprint 2026</span> S. Baroudi, H. Bredin, <strong>R. Marxer</strong></p>
     <p class="hl-note">Self-supervised pre-training that replaces masked prediction with a mask-free pseudo-separation objective over frozen random-projection codebooks — state-of-the-art diarization and separation on SUPERB with only ~86M inference parameters.</p>
     <p class="hl-links"><a href="https://hal.science/hal-05886754">HAL</a> · <a href="https://arxiv.org/abs/2610.04690">arXiv</a> · <a href="https://sevkod.github.io/SepRQ/">project</a></p>
+  </div>
+</div>
+
+<div class="hl-card">
+  <a class="hl-fig" href="https://hal.science/hal-05857021">
+    <img src="{{ '/assets/highlights/fig_lf2ar.png' | relative_url }}" alt="LF2AR architecture: backbone layers between composition and refinement layers with attention residuals" loading="lazy">
+  </a>
+  <div class="hl-text">
+    <h3>LF²AR: Accounting for Layerwise Dynamics to Improve Multimodal Adaptation of Language Models</h3>
+    <p class="hl-meta"><span class="badge b-conf">COLM 2026</span> S. Cuervo, A. Moumen, Y. Labrak, S. Khurana, A. Laurent, M. Rouvier, P. Woodland, <strong>R. Marxer</strong></p>
+    <p class="hl-note">Reading speech/image adaptation of text LMs through the layerwise abstraction–refinement dynamics of transformers, and instantiating it in a simple fusion/fission architecture.</p>
+    <p class="hl-links"><a href="https://hal.science/hal-05857021">HAL</a> · <a href="https://arxiv.org/abs/2503.06211">arXiv</a></p>
   </div>
 </div>
 
