@@ -12,7 +12,7 @@ I aim to model audio understanding without relying on explicit labels—a pursui
 
 My research initially centered on developing self-supervised speech representations and their applications in speech processing — from variable-rate hierarchical CPC for acoustic unit discovery ([NeurIPS 2022](https://doi.org/10.52202/068431-2536), winner of the [ZeroSpeech 2021 challenge](https://zerospeech.com/challenge_archive/2021/06_results/)) to microscopic intelligibility modelling ([ANR JCJC MIM](https://mim.lis-lab.fr/)) and joint diarization–separation ([PixIT, Odyssey 2024 Best Student Paper](https://doi.org/10.21437/odyssey.2024-17), winner of [DISPLACE 2024](https://displace2024.github.io/) and [DISPLACE-M 2026](https://displace2026.github.io/)).
 
-More recently, I have explored the interface between speech and text-based large language models (LLMs): their scaling behaviour ([EMNLP 2024](https://doi.org/10.18653/v1/2024.emnlp-main.21)), multimodal adaptation ([COLM 2026](https://hal.science/hal-05857021)), speech tokenization ([Interspeech 2025](https://doi.org/10.21437/Interspeech.2025-2612), [TMLR 2025 survey](https://hal.science/hal-05424376)) and self-supervised pre-training on mixtures (SepRQ).
+More recently, I have explored the interface between speech and text-based large language models (LLMs): their scaling behaviour ([EMNLP 2024](https://doi.org/10.18653/v1/2024.emnlp-main.21)), multimodal adaptation ([COLM 2026](https://hal.science/hal-05857021)), speech tokenization ([Interspeech 2025](https://doi.org/10.21437/Interspeech.2025-2612), [TMLR 2025 survey](https://hal.science/hal-05424376)) and self-supervised pre-training on mixtures ([SepRQ](https://sevkod.github.io/SepRQ/)).
 
 ## Bioacoustics
 
